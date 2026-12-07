@@ -1,6 +1,6 @@
 # 📋 Task Manager — Flutter To-Do List App
 
-> A full-stack mobile task management application built with **Flutter**, **PHP**, and **MySQL**, developed as a project for the *Mobile Programming (Flutter)* course at Palestine Technical University.
+> A full-stack mobile task management application built with **Flutter**, **PHP**, and **MySQL** .
 
 ---
 
